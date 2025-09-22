@@ -30,7 +30,7 @@ function Profile() {
 
     axios.get('/api/users', {
       headers: {
-        Authorization: `Bearer ${token}`
+        Authorization: 'Bearer ' + token
       }
     })
       .then(res => {

@@ -14,7 +14,7 @@ function Login() {
       router.push('/profile')
       return;
     }
-  }, [])
+  }, [router])
 
   const [data, setData] = useState({
     email: '',
