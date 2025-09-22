@@ -1,3 +1,4 @@
+import { JwtPayload } from "@/server/types/interfaces";
 import { verifyToken } from "@/server/utils/getToken";
 import { PrismaClient } from "@prisma/client";
 import { NextRequest, NextResponse } from "next/server";
@@ -13,7 +14,7 @@ export async function GET(req: NextRequest) {
 
   const token = authHeader.split(' ')[1];
 
-  const decoded: any = verifyToken(token);
+  const decoded = verifyToken(token) as JwtPayload | null;
 
   if (!decoded || !decoded.id) {
     return NextResponse.json({ error: 'Invalid token' }, { status: 401 });
