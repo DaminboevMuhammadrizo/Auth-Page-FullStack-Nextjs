@@ -27,7 +27,7 @@ function AuthPage() {
         <div className="bg-gray-800 p-8 rounded-lg shadow-lg w-full">
           <Login />
           <p className="mt-4 text-center text-sm text-gray-400">
-            Don't have an account?{" "}
+            Don&apos;t have an account?{" "}
             <button
               onClick={scrollToRegister}
               className="text-blue-400 hover:underline"
